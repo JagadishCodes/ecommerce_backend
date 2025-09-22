@@ -4,7 +4,7 @@ const { OAuth2Client } = require("google-auth-library")
 const nodemailer = require("nodemailer")
 const { Op } = require("sequelize")
 const Admin = require("../models/Admin")
-const User = require("../models/User")
+const User = require("../models/user")
 
 const googleClient = new OAuth2Client(process.env.GOOGLE_CLIENT_ID)
 

@@ -1,5 +1,5 @@
 const Address = require("../models/Address")
-const User = require("../models/User")
+const User = require("../models/user")
 const { Op } = require("sequelize")
 const sequelize = require("../config/db")
 

@@ -2,7 +2,7 @@ const Order = require("../models/Order")
 const OrderItem = require("../models/OrderItem")
 const OrderStatusHistory = require("../models/OrderStatusHistory")
 const Product = require("../models/Product")
-const User = require("../models/User")
+const User = require("../models/user")
 const { Op } = require("sequelize")
 const sequelize = require("../config/db")
 

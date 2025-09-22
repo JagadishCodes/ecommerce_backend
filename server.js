@@ -13,7 +13,7 @@ const healthRoutes = require("./routes/healthRoutes")
 const addressRoutes = require("./routes/addressRoutes")
 
 const Admin = require("./models/Admin")
-const User = require("./models/User")
+const User = require("./models/user")
 const Product = require("./models/Product")
 const Category = require("./models/Category")
 const Color = require("./models/units/Color")
